@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to React",
+    "instructor": "Jane Doe",
+    "thumbnail": "/images/react-thumb.png"
+  },
+  {
+    "id": 2,
+    "title": "Advanced CSS Techniques",
+    "instructor": "John Smith",
+    "thumbnail": "/images/css-thumb.jpg"
+  }
+]

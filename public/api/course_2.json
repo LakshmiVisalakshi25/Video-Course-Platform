@@ -1,0 +1,17 @@
+{
+  "id": 2,
+  "title": "Advanced CSS Techniques",
+  "description": "Master advanced CSS concepts like Flexbox, Grid, and animations.",
+  "lessons": [
+    {
+      "id": 201,
+      "title": "Flexbox Deep Dive",
+      "video_url": "/videos/css_lesson_1.mp4"
+    },
+    {
+      "id": 202,
+      "title": "CSS Grid Layout",
+      "video_url": "/videos/css_lesson_2.mp4"
+    }
+  ]
+}
